@@ -211,6 +211,8 @@ set( fc_minimal_sources
      src/crypto/crypto_data.cpp
      src/crypto/pq_dsa.cpp
      vendor/mldsa-native/hive_mldsa44.c
+     src/crypto/pq_kem.cpp
+     vendor/mlkem-native/hive_mlkem768.c
      src/io/json.cpp
      src/io/datastream.cpp
      src/io/sstream.cpp
@@ -376,6 +378,7 @@ SET( private_includes
     ${CMAKE_CURRENT_SOURCE_DIR}/vendor/equihash
     ${CMAKE_CURRENT_SOURCE_DIR}/vendor/simdjson
     ${CMAKE_CURRENT_SOURCE_DIR}/vendor/mldsa-native
+    ${CMAKE_CURRENT_SOURCE_DIR}/vendor/mlkem-native
     ${ECC_INCLUDE}
 )
 
